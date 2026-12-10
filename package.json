@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "ban-sensitive-files": "1.10.11",
-    "cz-conventional-changelog": "6.1.0",
+    "cz-conventional-changelog": "6.1.1",
     "husky": "9.1.7",
     "npm-run-all2": "9.1.0",
     "publint": "0.3.25"
